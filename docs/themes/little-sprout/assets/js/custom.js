@@ -5,7 +5,7 @@
  * @author iamshoaibktk@gmail.com  @license AFL-3.0
  */
 (function () {
-  var AGE = /^(.+?)\s*\((\d[^)]*cm)\)\s*$/;
+  var AGE = /^(.+?)\s*\((\d[^)]*(?:cm|см))\)\s*$/;
   var TARGETS = '.hbk-chip, .product-variant .btn-check + .btn > span, .hbk-qa__opt';
 
   function split(el) {

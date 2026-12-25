@@ -18,7 +18,7 @@ Little Sprout is a free PrestaShop 9 theme for baby and kids' clothing shops. It
 - **AJAX add to bag**: a side bag with the free-delivery bar, and a round "+" on each product card that asks for the age first.
 - **Search with live results**: a header search field that lists products with their photo and price while the customer types.
 - **Child theme of Hummingbird** (`parent: hummingbird`). No parent templates are copied, so Hummingbird and PrestaShop updates keep working.
-- **Hummingbird Theme Kit module** (`hbkit` v1.1.5): colours, fonts, corners, header and footer style as CSS variables, a top bar, and a homepage builder (banners, categories, faq, hero, image text, products, testimonials).
+- **Hummingbird Theme Kit module** (`hbkit` v1.1.6): colours, fonts, corners, header and footer style as CSS variables, a top bar, and a homepage builder (banners, categories, faq, hero, image text, products, testimonials).
 - **Page layouts you can switch in the back office**: side cart, cart page, category pages, product page and product cards, each with several picture-chosen styles. This demo uses: side cart that slides in; cart page with product cards; full-width grid with a filter button; minimal centred category header; classic product page; details in an accordion; 4 products per row; boxed product cards.
 - **One-click demo import**: 24 products with sizes/colours and features, 6 categories, brands, 8 CMS pages, main menu, footer links, reassurance blocks and 7 homepage sections.
 - **10 languages** for everything: English, French, Spanish, Italian, Polish, German, Czech, Dutch, Portuguese, Russian.
@@ -26,17 +26,22 @@ Little Sprout is a free PrestaShop 9 theme for baby and kids' clothing shops. It
 
 ## Requirements
 
-- PrestaShop 9.2 or newer with the Hummingbird theme (installed by default)
+- PrestaShop 9.2 or newer with the Hummingbird theme (installed by default). Tested on 9.2.0 and 9.2.2
 - PHP 8.1+
 
 ## Installation
 
-1. Download the release files: `little-sprout-theme-v1.0.5.zip` and `hbkit-v1.1.5.zip`.
-2. **Modules > Module Manager > Upload a module**: upload `hbkit-v1.1.5.zip`.
-3. **Design > Theme & Logo > Add new theme**: upload `little-sprout-theme-v1.0.5.zip`, then click *Use this theme*.
+1. Download the release files: `little-sprout-theme-v1.0.6.zip` and `hbkit-v1.1.6.zip`.
+2. **Modules > Module Manager > Upload a module**: upload `hbkit-v1.1.6.zip`.
+3. **Design > Theme & Logo > Add new theme**: upload `little-sprout-theme-v1.0.6.zip`, then click *Use this theme*.
 4. **Design > Theme Kit > Demo import**: pick *Little Sprout*, type `IMPORT` and click *Import this demo*.
    On a fresh shop keep *Remove existing content first* checked. Orders and customers are never touched.
 5. Adjust colours, fonts and page layouts in **Theme Kit > Design**, and every homepage section in **Theme Kit > Homepage sections**.
+
+## Updating
+
+1. **Modules > Module Manager > Upload a module**: upload the new `hbkit` zip. Your homepage sections, colours, settings and texts are kept.
+2. PrestaShop does not replace a theme that is already there. Unpack `little-sprout-theme-v1.0.6.zip` and copy its files over `themes/little-sprout/` by FTP, then clear the cache in **Advanced Parameters > Performance**. Keep a copy of any file you changed yourself.
 
 ## Customising safely
 
